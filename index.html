@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="dadJoke.css">
+  <title>昭和のおやじギャグ パートⅡ</title>
+</head>
+
+<body>
+  <div class="container">
+    <h1>昭和のおやじギャグ パートⅡ</h1>
+
+    <div class="main-content">
+      <!-- 左側：メインロゴ・リス・吹出エリア -->
+      <div class="left-panel">
+        <div class="image-area">
+          <img src="./ima.png" alt="昭和のおやじギャグ" class="logo-img">
+          <div class="squirrel-wrapper">
+            <img id="squirrel-image" src="./image.jpg" alt="リス" class="squirrel-img">
+            <div id="answer-board" class="balloon hidden"></div>
+          </div>
+        </div>
+        <p class="instruction">アスタリスくんをクリックするか、メッセージを送るとギャグが飛び出すよ！</p>
+      </div>
+
+      <!-- 右側：チャットエリア -->
+      <div class="right-panel">
+        <div class="chat-window">
+          <div class="chat-window-inner">
+            <ul id="chat-list"></ul>
+          </div>
+          <div class="chat-input-area">
+            <input type="text" id="chat-input" size="25" maxlength="20" placeholder="メッセージを入力...">
+            <input type="button" value="送信" id="chat-send">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="dadJoke.js"></script>
+</body>
+
+</html>
